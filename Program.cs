@@ -26,8 +26,7 @@ class Program
                     break;
 
                 case "3":
-                    Console.WriteLine("Quiz Game yakında...");
-                    Console.ReadKey();
+                    QuizGame.Play();
                     break;
 
                 case "4":
