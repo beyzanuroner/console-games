@@ -22,8 +22,7 @@ class Program
                     break;
 
                 case "2":
-                    Console.WriteLine("Rock Paper Scissors yakında...");
-                    Console.ReadKey();
+                    RockPaperScissors.Play();
                     break;
 
                 case "3":
